@@ -1,0 +1,162 @@
+<svg width="880" height="316" viewBox="0 0 880 316" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fernando Sotelo — Software Engineer &amp; UI/UX Designer">
+  <defs>
+    <pattern id="dot-grid-hd" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#FFFFFF" fill-opacity="0.06" />
+    </pattern>
+    <radialGradient id="top-glow-hd" cx="50%" cy="0%" r="72%">
+      <stop offset="0%" stop-color="#EF4444" stop-opacity="0.22" />
+      <stop offset="55%" stop-color="#EF4444" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="lamp-stage-glow-hd" cx="50%" cy="95%" r="70%">
+      <stop offset="0%" stop-color="#EF4444" stop-opacity="0.28" />
+      <stop offset="65%" stop-color="#EF4444" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#09090C" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="lamp-heater-hd" cx="50%" cy="85%" r="55%">
+      <stop offset="0%" stop-color="#EF4444" stop-opacity="0.8" />
+      <stop offset="50%" stop-color="#DC2626" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#0E0B10" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accent-text-hd" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EF4444" />
+      <stop offset="100%" stop-color="#F87171" />
+    </linearGradient>
+    <linearGradient id="cta-btn-hd" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DC2626" />
+      <stop offset="100%" stop-color="#B91C1C" />
+    </linearGradient>
+    <linearGradient id="metal-cap-hd" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#18181B" />
+      <stop offset="50%" stop-color="#3F3F46" />
+      <stop offset="100%" stop-color="#18181B" />
+    </linearGradient>
+    <linearGradient id="glass-streak-hd" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.24" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.16" />
+    </linearGradient>
+    <linearGradient id="wax-a-hd" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCA5A5" />
+      <stop offset="45%" stop-color="#EF4444" />
+      <stop offset="100%" stop-color="#B91C1C" />
+    </linearGradient>
+    <linearGradient id="wax-b-hd" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FB7185" />
+      <stop offset="55%" stop-color="#EF4444" />
+      <stop offset="100%" stop-color="#991B1B" />
+    </linearGradient>
+    <clipPath id="outer-clip-hd">
+      <rect x="1" y="1" width="878" height="314" rx="16" />
+    </clipPath>
+    <clipPath id="vessel-clip-hd">
+      <path d="M687 95 C673 95 660 120 658 158 C656 188 666 206 675 212 L741 212 C750 206 760 188 758 158 C756 120 743 95 729 95 Z" />
+    </clipPath>
+  </defs>
+
+  <!-- Outer Canvas (matches fsot.me dark canvas + dot grid + crimson top glow) -->
+  <g clip-path="url(#outer-clip-hd)">
+    <rect x="1" y="1" width="878" height="314" rx="16" fill="#09090B" />
+    <rect x="1" y="1" width="878" height="314" rx="16" fill="url(#dot-grid-hd)" />
+    <rect x="1" y="1" width="878" height="314" rx="16" fill="url(#top-glow-hd)" />
+
+    <!-- Top Mini Navbar -->
+    <rect x="1" y="1" width="878" height="46" fill="#09090B" fill-opacity="0.82" />
+    <line x1="1" y1="47" x2="879" y2="47" stroke="#27272E" stroke-width="1" />
+    <rect x="1" y="1" width="240" height="2" fill="#EF4444" />
+  </g>
+  <rect x="1" y="1" width="878" height="314" rx="16" stroke="#27272E" stroke-width="1.5" />
+
+  <!-- Navbar Left: FS. BrandMark + Name -->
+  <g transform="translate(28, 10) scale(0.75)">
+    <rect x="1.5" y="1.5" width="33" height="33" rx="9" fill="#111115" stroke="#27272E" stroke-width="1.5" />
+    <path d="M10 25V11H18.5M10 17.5H16.5" stroke="#FAFAFA" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M25.5 13.5C25.5 11.8 24 11 22.2 11C20.4 11 19.2 12 19.2 13.5C19.2 15.3 21 15.8 22.8 16.4C24.7 17 26 17.8 26 19.8C26 21.7 24.5 23 22.2 23C20.4 23 19.1 22.1 18.8 20.6" stroke="#EF4444" stroke-width="2.2" stroke-linecap="round" />
+    <circle cx="26" cy="25" r="2" fill="#EF4444" />
+  </g>
+  <text x="63" y="28" fill="#FAFAFA" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="13.5" font-weight="700">Fernando Sotelo</text>
+
+  <!-- Navbar Center & Right -->
+  <text x="415" y="27" text-anchor="middle" fill="#A1A1AA" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="12" font-weight="500">Skills  ·  Projects  ·  Experience  ·  Certifications</text>
+  <g transform="translate(766, 11)">
+    <rect x="0" y="0" width="86" height="26" rx="8" fill="url(#cta-btn-hd)" />
+    <text x="43" y="17" text-anchor="middle" fill="#FFFFFF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="11.5" font-weight="600">fsot.me ↗</text>
+  </g>
+
+  <!-- Left Hero Column -->
+  <!-- Status Pill -->
+  <g transform="translate(28, 68)">
+    <rect x="0" y="0" width="180" height="26" rx="13" fill="#111115" stroke="#27272E" stroke-width="1" />
+    <circle cx="15" cy="13" r="3.5" fill="#10B981" />
+    <text x="26" y="17" fill="#A1A1AA" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="500">Open to opportunities</text>
+  </g>
+
+  <!-- Two-Tone Hero H1 -->
+  <text x="28" y="138" fill="#FAFAFA" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="35" font-weight="700" letter-spacing="-0.8">Software Engineer &amp;</text>
+  <text x="28" y="178" fill="url(#accent-text-hd)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="35" font-weight="700" letter-spacing="-0.8">UI/UX Designer</text>
+
+  <!-- Concise Bio -->
+  <text x="28" y="208" fill="#A1A1AA" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="13.5" font-weight="400">10th-cycle Software Engineering student (UTP) building full-stack web apps,</text>
+  <text x="28" y="227" fill="#A1A1AA" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="13.5" font-weight="400">Figma design systems, Power BI analytics, and AI-augmented workflows.</text>
+
+  <!-- 3 Mini-Stat Cards (HeroLab Snapshot Row) -->
+  <g transform="translate(28, 248)">
+    <rect x="0" y="0" width="154" height="46" rx="10" fill="#111115" stroke="#27272E" stroke-width="1" />
+    <text x="77" y="19" text-anchor="middle" fill="#FAFAFA" font-family="'JetBrains Mono', Consolas, monospace" font-size="12.5" font-weight="700">2022 — 2026</text>
+    <text x="77" y="36" text-anchor="middle" fill="#A1A1AA" font-family="'Segoe UI', Inter, sans-serif" font-size="11">10th cycle · UTP</text>
+
+    <rect x="164" y="0" width="136" height="46" rx="10" fill="#111115" stroke="#27272E" stroke-width="1" />
+    <text x="232" y="19" text-anchor="middle" fill="#FAFAFA" font-family="'JetBrains Mono', Consolas, monospace" font-size="12.5" font-weight="700">C1</text>
+    <text x="232" y="36" text-anchor="middle" fill="#A1A1AA" font-family="'Segoe UI', Inter, sans-serif" font-size="11">English C1</text>
+
+    <rect x="310" y="0" width="166" height="46" rx="10" fill="#111115" stroke="#27272E" stroke-width="1" />
+    <text x="393" y="19" text-anchor="middle" fill="#FAFAFA" font-family="'JetBrains Mono', Consolas, monospace" font-size="12.5" font-weight="700">IBM</text>
+    <text x="393" y="36" text-anchor="middle" fill="#A1A1AA" font-family="'Segoe UI', Inter, sans-serif" font-size="11">Design Thinking</text>
+  </g>
+
+  <!-- Right Column: Crimson Lava Lamp Centerpiece (.surface-card) -->
+  <rect x="564" y="64" width="288" height="230" rx="16" fill="#111115" stroke="#27272E" stroke-width="1.2" />
+  <!-- Card Header -->
+  <path d="M584 82 C584 78 587 76 588 73 C590 75 591 77.5 591 79.5 C592 78.5 592.5 77.5 592.5 76.5 C594 78.5 594.5 80.5 594 82.5 C593.5 84.5 591.5 86 589 86 C586 86 584 84 584 82 Z" fill="#EF4444" />
+  <text x="600" y="83" fill="#A1A1AA" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" font-weight="500">Lava Lamp · SVG + CSS</text>
+
+  <!-- Inner Lava Stage -->
+  <rect x="578" y="92" width="260" height="188" rx="12" fill="#09090C" stroke="#27272E" stroke-width="1" />
+  <rect x="578" y="92" width="260" height="188" rx="12" fill="url(#lamp-stage-glow-hd)" />
+
+  <!-- Top Cap -->
+  <path d="M686 96 C686 92 691 90 708 90 C725 90 730 92 730 96 Z" fill="url(#metal-cap-hd)" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.9" />
+
+  <!-- Glass Vessel -->
+  <path d="M687 95 C673 95 660 120 658 158 C656 188 666 206 675 212 L741 212 C750 206 760 188 758 158 C756 120 743 95 729 95 Z" fill="#0E0B10" />
+
+  <!-- Liquid & Glowing Lava Blobs -->
+  <g clip-path="url(#vessel-clip-hd)">
+    <rect x="652" y="150" width="112" height="70" fill="url(#lamp-heater-hd)" />
+    <!-- Top wax pool -->
+    <ellipse cx="708" cy="95" rx="34" ry="12" fill="#DC2626" />
+    <!-- Bottom wax pool -->
+    <ellipse cx="708" cy="213" rx="44" ry="15" fill="url(#wax-a-hd)" />
+    <!-- Floating Lava Blobs -->
+    <circle cx="696" cy="176" r="19" fill="url(#wax-a-hd)">
+      <animate attributeName="cy" values="176;148;176" dur="7s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="724" cy="134" r="15" fill="url(#wax-b-hd)">
+      <animate attributeName="cy" values="134;164;134" dur="8.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="702" cy="118" r="10.5" fill="url(#wax-a-hd)">
+      <animate attributeName="cy" values="118;140;118" dur="6.2s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="728" cy="186" r="11" fill="#EF4444" />
+    <!-- Specular Glass Highlight -->
+    <rect x="668" y="106" width="7" height="94" rx="3.5" fill="url(#glass-streak-hd)" />
+  </g>
+  <path d="M687 95 C673 95 660 120 658 158 C656 188 666 206 675 212 L741 212 C750 206 760 188 758 158 C756 120 743 95 729 95 Z" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1" />
+
+  <!-- Bottom Brushed Metal Base + Glowing Crimson LED Bar -->
+  <path d="M675 212 L741 212 L746 226 C746 230 742 233 737 233 L679 233 C674 233 670 230 670 226 Z" fill="url(#metal-cap-hd)" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.9" />
+  <rect x="690" y="221" width="36" height="3" rx="1.5" fill="#EF4444" />
+
+  <!-- Stage Hint Caption -->
+  <text x="708" y="260" text-anchor="middle" fill="#A1A1AA" font-family="'JetBrains Mono', Consolas, monospace" font-size="10">fsot.me · Interactive Dark &amp; Light System</text>
+</svg>
